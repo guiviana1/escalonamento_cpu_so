@@ -16,7 +16,7 @@ struct Processo {
 
 // Um trecho do diagrama; quem usou a CPU e em qual intervalo
 struct Trecho {
-    std::string nome;  // nome do processo, ou "--" quando a CPU fica ociosa
+    std::string nome; 
     int inicio;
     int fim;
 };
