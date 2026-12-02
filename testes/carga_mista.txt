@@ -1,5 +1,5 @@
 # Carga mista: um processo longo chega primeiro e varios curtos logo depois
-# (situacao que provoca o "efeito comboio" no FCFS)
+# (situacao pra provocar o "efeito comboio" no FCFS)
 # NOME CHEGADA DURACAO
 P1 0 10
 P2 1 2

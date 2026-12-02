@@ -1,8 +1,3 @@
-// Simulador de escalonamento de CPU: FCFS, SJF e Round Robin
-//
-// Uso:  ./escalonador <arquivo_de_processos> [quantum]
-//   quantum: fatia de tempo do Round Robin (padrao = 2)
-
 #include <cstdlib>
 #include <iomanip>
 #include <iostream>

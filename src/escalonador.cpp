@@ -10,8 +10,9 @@ using namespace std;
 
 // ---------------------------------------------------------------
 // Leitura do arquivo de entrada
-// Formato de cada linha: NOME CHEGADA DURACAO   (ex.: P1 0 5)
+// Formato de cada linha: 'NOME CHEGADA DURACAO (ex.: P1 0 5)', conforme arquivos de teste
 // Linhas vazias ou comecando com # sao ignoradas.
+// Lê o arquivo e preenche o vector<Processo> processos.
 // ---------------------------------------------------------------
 bool lerProcessos(const string& arquivo, vector<Processo>& processos) {
     ifstream entrada(arquivo);
@@ -44,14 +45,12 @@ bool lerProcessos(const string& arquivo, vector<Processo>& processos) {
     return true;
 }
 
-// Calcula retorno e espera de um processo que acabou de terminar
 static void finalizar(Processo& p, int tempo) {
     p.termino = tempo;
     p.retorno = p.termino - p.chegada;
     p.espera = p.retorno - p.duracao;
 }
 
-// Adiciona um trecho ao Gantt (junta com o anterior se for o mesmo processo)
 static void adicionarTrecho(vector<Trecho>& gantt, const string& nome, int inicio, int fim) {
     if (!gantt.empty() && gantt.back().nome == nome && gantt.back().fim == inicio) {
         gantt.back().fim = fim;
@@ -185,7 +184,7 @@ vector<Trecho> roundRobin(vector<Processo>& processos, int quantum) {
         adicionarChegadas(processos, naFila, fila, tempo);
 
         if (fila.empty()) {
-            // CPU ociosa ate o proximo processo chegar
+            //ocioso!
             int proxima = -1;
             for (int i = 0; i < n; i++) {
                 if (!naFila[i] && (proxima == -1 || processos[i].chegada < proxima)) {
@@ -213,7 +212,7 @@ vector<Trecho> roundRobin(vector<Processo>& processos, int quantum) {
         adicionarChegadas(processos, naFila, fila, tempo);
 
         if (restante[atual] > 0) {
-            fila.push(atual);  // volta para o fim da fila
+            fila.push(atual);
         } else {
             finalizar(processos[atual], tempo);
             concluidos++;

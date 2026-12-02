@@ -1,9 +1,8 @@
 # Simulador de Escalonamento de CPU
 
-Projeto final de Sistemas Operacionais (UFRN/DIMAP). Simula e compara os algoritmos
-**FCFS**, **SJF** (não preemptivo) e **Round Robin**.
+Simula e compara os algoritmos **FCFS**, **SJF** (não preemptivo) e **Round Robin**.
 
-## Estrutura
+## Estrutura Geral
 
 ```
 src/          código-fonte (main.cpp, escalonador.h, escalonador.cpp)
@@ -37,3 +36,8 @@ make testes
 
 Roda a validação com o exemplo do livro (Silberschatz) e os testes de comparação.
 As saídas completas ficam em `testes/resultados/`.
+
+## Alunos
+
+1. Luis Guilherme Lucas Barreto
+2. Luiz Guilherme Carvalho Viana
