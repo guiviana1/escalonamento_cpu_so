@@ -1,0 +1,6 @@
+# executavel gerado pelo make
+escalonador
+*.o
+
+# arquivos temporarios do Word
+~$*

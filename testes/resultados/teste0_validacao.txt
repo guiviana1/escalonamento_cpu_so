@@ -1,0 +1,40 @@
+Arquivo: testes/validacao_livro.txt | Processos: 3 | Quantum (RR): 4
+
+========== FCFS (First-Come, First-Served) ==========
+Diagrama de Gantt:
+[0-24] P1  [24-27] P2  [27-30] P3  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        24       24       24       0        
+P2        0        3        27       27       24       
+P3        0        3        30       30       27       
+Tempo medio de espera:  17.00
+Tempo medio de retorno: 27.00
+
+========== SJF (Shortest Job First) ==========
+Diagrama de Gantt:
+[0-3] P2  [3-6] P3  [6-30] P1  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        24       30       30       6        
+P2        0        3        3        3        0        
+P3        0        3        6        6        3        
+Tempo medio de espera:  3.00
+Tempo medio de retorno: 13.00
+
+========== Round Robin (quantum = 4) ==========
+Diagrama de Gantt:
+[0-4] P1  [4-7] P2  [7-10] P3  [10-30] P1  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        24       30       30       6        
+P2        0        3        7        7        4        
+P3        0        3        10       10       7        
+Tempo medio de espera:  5.67
+Tempo medio de retorno: 15.67
+
+========== COMPARACAO ==========
+Algoritmo     Espera media    Retorno medio
+FCFS          17.00           27.00
+SJF           3.00            13.00
+RR            5.67            15.67

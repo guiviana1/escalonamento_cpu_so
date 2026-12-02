@@ -1,0 +1,46 @@
+Arquivo: testes/carga_mista.txt | Processos: 5 | Quantum (RR): 10
+
+========== FCFS (First-Come, First-Served) ==========
+Diagrama de Gantt:
+[0-10] P1  [10-12] P2  [12-15] P3  [15-16] P4  [16-20] P5  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        10       10       10       0        
+P2        1        2        12       11       9        
+P3        2        3        15       13       10       
+P4        3        1        16       13       12       
+P5        4        4        20       16       12       
+Tempo medio de espera:  8.60
+Tempo medio de retorno: 12.60
+
+========== SJF (Shortest Job First) ==========
+Diagrama de Gantt:
+[0-10] P1  [10-11] P4  [11-13] P2  [13-16] P3  [16-20] P5  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        10       10       10       0        
+P2        1        2        13       12       10       
+P3        2        3        16       14       11       
+P4        3        1        11       8        7        
+P5        4        4        20       16       12       
+Tempo medio de espera:  8.00
+Tempo medio de retorno: 12.00
+
+========== Round Robin (quantum = 10) ==========
+Diagrama de Gantt:
+[0-10] P1  [10-12] P2  [12-15] P3  [15-16] P4  [16-20] P5  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        10       10       10       0        
+P2        1        2        12       11       9        
+P3        2        3        15       13       10       
+P4        3        1        16       13       12       
+P5        4        4        20       16       12       
+Tempo medio de espera:  8.60
+Tempo medio de retorno: 12.60
+
+========== COMPARACAO ==========
+Algoritmo     Espera media    Retorno medio
+FCFS          8.60            12.60
+SJF           8.00            12.00
+RR            8.60            12.60

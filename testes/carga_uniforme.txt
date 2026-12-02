@@ -1,0 +1,6 @@
+# Carga uniforme: todos os processos chegam juntos e tem a mesma duracao
+# NOME CHEGADA DURACAO
+P1 0 4
+P2 0 4
+P3 0 4
+P4 0 4

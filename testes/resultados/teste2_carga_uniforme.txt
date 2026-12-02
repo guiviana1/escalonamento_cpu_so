@@ -1,0 +1,43 @@
+Arquivo: testes/carga_uniforme.txt | Processos: 4 | Quantum (RR): 2
+
+========== FCFS (First-Come, First-Served) ==========
+Diagrama de Gantt:
+[0-4] P1  [4-8] P2  [8-12] P3  [12-16] P4  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        4        4        4        0        
+P2        0        4        8        8        4        
+P3        0        4        12       12       8        
+P4        0        4        16       16       12       
+Tempo medio de espera:  6.00
+Tempo medio de retorno: 10.00
+
+========== SJF (Shortest Job First) ==========
+Diagrama de Gantt:
+[0-4] P1  [4-8] P2  [8-12] P3  [12-16] P4  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        4        4        4        0        
+P2        0        4        8        8        4        
+P3        0        4        12       12       8        
+P4        0        4        16       16       12       
+Tempo medio de espera:  6.00
+Tempo medio de retorno: 10.00
+
+========== Round Robin (quantum = 2) ==========
+Diagrama de Gantt:
+[0-2] P1  [2-4] P2  [4-6] P3  [6-8] P4  [8-10] P1  [10-12] P2  [12-14] P3  [14-16] P4  
+
+Processo  Chegada  Duracao  Termino  Retorno  Espera   
+P1        0        4        10       10       6        
+P2        0        4        12       12       8        
+P3        0        4        14       14       10       
+P4        0        4        16       16       12       
+Tempo medio de espera:  9.00
+Tempo medio de retorno: 13.00
+
+========== COMPARACAO ==========
+Algoritmo     Espera media    Retorno medio
+FCFS          6.00            10.00
+SJF           6.00            10.00
+RR            9.00            13.00
